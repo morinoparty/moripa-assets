@@ -36,6 +36,7 @@
 | `atsumori` | あつもり | あちちちち！！ |
 | `kamimori` | かみもり | 神々いづるまち。 |
 | `sekkakyo` | 雪華郷 | 愛に雪、恋を白 |
+| `kitsuneme` | きつねめ | （未定） |
 
 ## URL
 
@@ -77,3 +78,6 @@ pnpm build   # 素材を生成して docs/out に出力
 
 `logo/morinoparty/morinoparty.svg` と `morinoparty-text-white.svg` は、`morinopartyweb` リポジトリの `assets/svg/moripa-img-nobg-logo.svg` と `assets/svg/moripalogo.svg` をそのままコピーしたものです
 （2026-11-25 に、72px の `logo-72.png` を同じロゴのベクター版に置き換えました）。
+
+`city/kitsuneme/kitsuneme.png` は、2026-12-03 にゲーム内で撮ったきつねめのスクリーンショット（1920x1009）を、高さを 1080px に合わせて拡大し、左右を切り取って 1920x1080 にしたものです。
+きつねめの文字画像（`kitsuneme-text.png`）とキャッチコピーはまだありません。

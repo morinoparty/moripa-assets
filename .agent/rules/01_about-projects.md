@@ -29,6 +29,7 @@ Cloudflare Workers（https://assets.morinoparty.workers.dev/）から配信し�
 | `atsumori` | あつもり | あちちちち！！ |
 | `kamimori` | かみもり | 神々いづるまち。 |
 | `sekkakyo` | 雪華郷 | 愛に雪、恋を白 |
+| `kitsuneme` | きつねめ | （未定） |
 
 ## 主な技術スタック
 - 素材の生成: Node.js（TypeScript をそのまま実行）、sharp、blurhash
