@@ -1,5 +1,5 @@
 # Dependabot の設定
-# npm (pnpm) と GitHub Actions を週次で更新する。
+# npm (pnpm) は週次、GitHub Actions は CI の土台なので毎日更新を確認する。
 # npm は minor / patch を 1 つの PR にまとめ、major は依存ごとに個別の PR にする。
 # GitHub Actions の更新は 1 つの PR にまとめる (同じワークフローを触る PR 同士が競合しないように)。
 # PR のタイトル (コミットメッセージ) は gitmoji の ⬆️ から始める。
@@ -24,7 +24,7 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "weekly"
+      interval: "daily"
     commit-message:
       prefix: "⬆️"
     groups:
