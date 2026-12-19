@@ -38,6 +38,7 @@ CI (`check.yml`) でも `pnpm build` (素材の生成を含む)、`pnpm check:ci
 | `src/lib/shared.ts` | サイト名、GitHub リポジトリ、マニフェストの読み込み |
 | `src/lib/manifest-types.ts` | `manifest.json` の型 |
 | `src/lib/source.ts` | Fumadocs のソースの定義と、サイドバーで使うアイコンの対応表 |
+| `src/lib/docs-index.ts` | ブラウザでページを探すための索引 (`api/docs.json`) の組み立てと読み込み |
 | `src/styles/` | Tailwind CSS (fumadocs-ui) と Chlorophyll のデザイントークンの CSS |
 | `vite.config.ts` | Vite+ の設定 (プラグイン、プリレンダー、フォーマット、リント) |
 | `pnpm-workspace.yaml` | Vite+ のバージョン (catalog) と pnpm の設定 |
@@ -115,5 +116,6 @@ BASE_PATH=/preview pnpm build
 | `manifest.json` | すべての素材の一覧 |
 | `_headers` | CORS とキャッシュのヘッダー |
 | `api/search.json` | 検索インデックス (検索はブラウザ内で行う) |
+| `api/docs.json` | サイドバーとページの索引 (ブラウザでのページ遷移で使う) |
 | `llms.txt` / `llms-full.txt` | LLM 向けのページ一覧と全文 |
 | `404.html` | 存在しない URL で返すページ (`src/routes/404.tsx`) |
